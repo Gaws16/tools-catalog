@@ -11,13 +11,13 @@ export function Footer({ locale }: FooterProps) {
   const t = getTranslations(locale);
 
   return (
-    <footer className="border-t bg-muted/50">
+    <footer className="border-t bg-slate-50">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Company Info */}
           <div className="space-y-4">
-            <h3 className="text-lg font-semibold">DrillBits</h3>
-            <p className="text-sm text-muted-foreground">
+            <h3 className="text-lg font-semibold text-slate-900">DrillBits</h3>
+            <p className="text-sm text-slate-600">
               {locale === "bg"
                 ? "Вашият надежден партньор за свредла и аксесоари"
                 : "Your trusted partner for drill bits and accessories"}
@@ -26,12 +26,12 @@ export function Footer({ locale }: FooterProps) {
 
           {/* Quick Links */}
           <div className="space-y-4">
-            <h4 className="text-sm font-semibold">{t("nav.categories")}</h4>
+            <h4 className="text-sm font-semibold text-slate-900">{t("nav.categories")}</h4>
             <ul className="space-y-2 text-sm">
               <li>
                 <Link
                   href={`/${locale}/catalog`}
-                  className="text-muted-foreground hover:text-foreground"
+                  className="text-slate-600 hover:text-blue-600 transition-colors"
                 >
                   {t("nav.catalog")}
                 </Link>
@@ -39,7 +39,7 @@ export function Footer({ locale }: FooterProps) {
               <li>
                 <Link
                   href={`/${locale}/about`}
-                  className="text-muted-foreground hover:text-foreground"
+                  className="text-slate-600 hover:text-blue-600 transition-colors"
                 >
                   {t("nav.about")}
                 </Link>
@@ -47,7 +47,7 @@ export function Footer({ locale }: FooterProps) {
               <li>
                 <Link
                   href={`/${locale}/contact`}
-                  className="text-muted-foreground hover:text-foreground"
+                  className="text-slate-600 hover:text-blue-600 transition-colors"
                 >
                   {t("nav.contact")}
                 </Link>
@@ -57,24 +57,24 @@ export function Footer({ locale }: FooterProps) {
 
           {/* Contact Info */}
           <div className="space-y-4">
-            <h4 className="text-sm font-semibold">{t("nav.contact")}</h4>
+            <h4 className="text-sm font-semibold text-slate-900">{t("nav.contact")}</h4>
             <ul className="space-y-3 text-sm">
-              <li className="flex items-center gap-2 text-muted-foreground">
+              <li className="flex items-center gap-2 text-slate-600">
                 <Phone className="h-4 w-4" />
-                <a href="tel:+359123456789" className="hover:text-foreground">
+                <a href="tel:+359123456789" className="hover:text-blue-600 transition-colors">
                   +359 123 456 789
                 </a>
               </li>
-              <li className="flex items-center gap-2 text-muted-foreground">
+              <li className="flex items-center gap-2 text-slate-600">
                 <Mail className="h-4 w-4" />
                 <a
                   href="mailto:info@drillbits.bg"
-                  className="hover:text-foreground"
+                  className="hover:text-blue-600 transition-colors"
                 >
                   info@drillbits.bg
                 </a>
               </li>
-              <li className="flex items-start gap-2 text-muted-foreground">
+              <li className="flex items-start gap-2 text-slate-600">
                 <MapPin className="h-4 w-4 mt-0.5" />
                 <span>
                   {locale === "bg"
@@ -87,8 +87,8 @@ export function Footer({ locale }: FooterProps) {
 
           {/* Business Hours */}
           <div className="space-y-4">
-            <h4 className="text-sm font-semibold">{t("contact.businessHours")}</h4>
-            <div className="text-sm text-muted-foreground space-y-1">
+            <h4 className="text-sm font-semibold text-slate-900">{t("contact.businessHours")}</h4>
+            <div className="text-sm text-slate-600 space-y-1">
               <p>
                 {locale === "bg"
                   ? "Понеделник - Петък: 9:00 - 18:00"
@@ -106,7 +106,7 @@ export function Footer({ locale }: FooterProps) {
           </div>
         </div>
 
-        <div className="mt-8 pt-8 border-t text-center text-sm text-muted-foreground">
+        <div className="mt-8 pt-8 border-t text-center text-sm text-slate-600">
           <p>
             © {new Date().getFullYear()} DrillBits.{" "}
             {locale === "bg"

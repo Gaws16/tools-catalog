@@ -23,7 +23,7 @@ export function LanguageSwitcher({ currentLocale }: LanguageSwitcherProps) {
 
   return (
     <div className="flex items-center gap-2">
-      <Globe className="h-4 w-4 text-muted-foreground" />
+      <Globe className="h-4 w-4 text-slate-600" />
       <div className="flex gap-1">
         {locales.map((locale) => (
           <Button
@@ -31,7 +31,11 @@ export function LanguageSwitcher({ currentLocale }: LanguageSwitcherProps) {
             variant={currentLocale === locale ? "default" : "ghost"}
             size="sm"
             onClick={() => switchLanguage(locale)}
-            className="h-8 px-2 text-xs"
+            className={`h-8 px-2 text-xs ${
+              currentLocale === locale
+                ? "bg-blue-600 text-white hover:bg-blue-700"
+                : "text-slate-700 hover:text-slate-900 hover:bg-slate-100"
+            }`}
           >
             {localeNames[locale]}
           </Button>
